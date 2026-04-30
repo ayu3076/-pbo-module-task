@@ -1,0 +1,14 @@
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\obj\Debug\net10.0\SistemKendaraan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\obj\Debug\net10.0\SistemKendaraan.AssemblyInfoInputs.cache
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\obj\Debug\net10.0\SistemKendaraan.AssemblyInfo.cs
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\obj\Debug\net10.0\SistemKendaraan.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\bin\Debug\net10.0\SistemKendaraan.exe
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\bin\Debug\net10.0\SistemKendaraan.deps.json
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\bin\Debug\net10.0\SistemKendaraan.runtimeconfig.json
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\bin\Debug\net10.0\SistemKendaraan.dll
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\bin\Debug\net10.0\SistemKendaraan.pdb
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\obj\Debug\net10.0\SistemKendaraan.dll
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\obj\Debug\net10.0\refint\SistemKendaraan.dll
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\obj\Debug\net10.0\SistemKendaraan.pdb
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\obj\Debug\net10.0\SistemKendaraan.genruntimeconfig.cache
+C:\Users\LENOVO SLIM 3\source\repos\SistemKendaraan\SistemKendaraan\obj\Debug\net10.0\ref\SistemKendaraan.dll
